@@ -13,7 +13,8 @@ HTML5
 ## Engines/Framework Tools
 Unity 3D & 2D   
 Git/Github   
-Blender
+Aseprite
+Itch.io
 
 ## Game Design
 Level Design   
