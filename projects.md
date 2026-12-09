@@ -8,6 +8,7 @@ Set in the Sengoku Period, Japan, A cowboy has been taken aboard a ship and find
 
 This Hack and Slash Survival game taught me building everything from scratch. From making pixel art and animations through Aseprite to learning what Parallax is and how to make an infinite loop for a visually appealing background.
 
+<video src="{{ '/assets/videos/Rotrd.mkv' | relative_url }}" width="100%" controls></video>
 # Toy Soldier Down
 Shoot your way out of the room and into your space ship. Solve custom puzzles and trigger multiple cutscenes until you reach the final boss, Robot Brad.
 
