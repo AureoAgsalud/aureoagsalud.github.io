@@ -3,6 +3,11 @@ layout: page
 title: "Featured Projects"
 subtitle: "A look at what I've been working on"
 ---
+# Ronin of The Red Dust
+Set in the Sengoku Period, Japan, A cowboy has been taken aboard a ship and finds himself stuck in a country that's unfamiliar. The Red Dust Dojo takes him in and trains him the ways of the Samurai. However, other clans didn't like the idea of teaching their culture and kills off the members of the Red Dust. Hayato, the name given to the cowboy, gears up and finds vengeance as a masterless samurai.
+
+This Hack and Slash Survival game taught me building everything from scratch. From making pixel art and animations through Aseprite to learning what Parallax is and how to make an infinite loop for a visually appealing background.
+
 # Toy Soldier Down
 Shoot your way out of the room and into your space ship. Solve custom puzzles and trigger multiple cutscenes until you reach the final boss, Robot Brad.
 
