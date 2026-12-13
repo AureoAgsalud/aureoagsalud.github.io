@@ -21,3 +21,12 @@ Level Design
 Scripting   
 User Interface
 Gameplay Systems Design
+2D Animations
+
+## Certificates
+Cisco Networking Academy Certificates:
+Intro to Networks
+Networking Essentials
+Intro to Cybersecurity
+Intro to IoT
+
