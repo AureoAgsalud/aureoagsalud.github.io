@@ -4,7 +4,7 @@ title: Skills
 subtitle: 
 ---
 ## Languages
-C#
+C#\
 Java   
 Python   
 JavaScript   
@@ -20,7 +20,7 @@ Itch.io
 Level Design   
 Scripting   
 User Interface
-Gameplay Systems Design
+Gameplay Systems Design\
 2D Animations
 
 ## Certificates
